@@ -1,0 +1,39 @@
+{
+  "name": "vela-terminal",
+  "version": "2.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build --webpack",
+    "start": "next start",
+    "test": "node --import tsx --test tests/*.test.ts && node tests/db.mjs",
+    "demo": "node simulation/build.mjs",
+    "check": "tsc --noEmit",
+    "contract": "node --import tsx lib/spec.ts",
+    "ledger": "node --import tsx lib/check-ledger.ts"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.3",
+    "@fontsource/dm-sans": "^5.3.1",
+    "@fontsource/newsreader": "^5.3.1",
+    "@noble/hashes": "^2.5.0",
+    "@supabase/supabase-js": "^2.120.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "lucide-react": "^1.93.0",
+    "next": "^16.5.2",
+    "pdf-lib": "^1.17.1",
+    "prettier": "^3.10.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "server-only": "^0.0.1",
+    "stripe": "^18.5.0",
+    "typescript": "^7.0.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "tsx": "^4.23.16"
+  }
+}
